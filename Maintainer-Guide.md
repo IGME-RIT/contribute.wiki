@@ -51,26 +51,26 @@ The Atlas backend can be found at [https://atlas-backend.herokuapp.com/](https:/
 4. Add an `igme_config.yml` file to the root of the tutorial folder. For an example of a good configuration file, check out [this example](https://github.com/IGME-RIT/normal-mapping-tutorial/blob/master/igme_config.yml).
 
 	```yaml
-	title:
+	title:		 # Full name of tutorial
 	author:
-  		name:
-  		email:
-  		github:
-	description:
-	language:
+  		name:	 # Full name of author
+  		email:	 # Email address
+  		github:	 # Github username
+	description:	 # A short description of the tutorial
+	language:	 # Language the tutorial is written in
 	image:
-  		icon:
-  		banner:
-	tags:
+  		icon:	 # Link to icon image
+  		banner:	 # Link to banner image
+	tags: 		 # Search keywords
+  		-	
+  		-	
+	extra_resources: # Links to extra resources
   		-
-  		-
-	extra_resources:
-  		-
-	connections:
-  		-
+	connections:	 # Parent connections 
+  		-	 # Repository name of parent tutorial
 	```
 
-5. [Create a new repository](https://github.com/new) on GitHub under the [IGME-RIT](https://github.com/IGME-RIT) organization.
+5. [Create a new repository](https://github.com/new) on GitHub under the [IGME-RIT](https://github.com/IGME-RIT) organization. Name it so its name is consistent with the other tutorial projects on the organization.
 6. Push the tutorial to the remote repository.
 
 	```bash
